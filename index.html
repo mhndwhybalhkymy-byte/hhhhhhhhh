@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Destinations</title>
+    <style>
+        body {
+            background-color: #f8f9fa;
+            color: #2b2d42;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-size: 15px;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            width: 80%;
+            max-width: 850px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        .styled-table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: #ffffff;
+            border: 1px solid #e0e0e0;
+            border-radius: 6px;
+            overflow: hidden;
+        }
+
+        .styled-table th {
+            background-color: #2c3e50;
+            color: #ffffff;
+            font-weight: 600;
+            padding: 12px 15px;
+            text-align: left;
+            border: 1px solid #34495e;
+        }
+
+        .styled-table td {
+            padding: 12px 15px;
+            vertical-align: middle;
+            text-align: left;
+            border: 1px solid #eeeeee;
+        }
+
+        .styled-table tbody tr:nth-child(even) {
+            background-color: #fcfcfc;
+        }
+
+        .id-cell {
+            font-weight: bold;
+            color: #2c3e50;
+        }
+
+        .name-cell {
+            font-weight: 500;
+            color: #333333;
+        }
+
+        .table-link {
+            color: #2980b9;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .table-link:hover {
+            text-decoration: underline;
+        }
+
+        .custom-list {
+            list-style-type: square;
+            padding-left: 20px;
+            margin: 0;
+            color: #555555;
+        }
+
+        .custom-list-numbered {
+            list-style-type: decimal;
+            padding-left: 20px;
+            margin: 0;
+            color: #555555;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="main-container" class="container">
+        <table id="custom-table" class="styled-table">
+            <thead>
+                <tr>
+                    <th>Code</th>
+                    <th>Destination</th>
+                    <th>Guide</th>
+                    <th>Attractions</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td class="id-cell">01</td>
+                    <td class="name-cell">Paris (France)</td>
+                    <td>
+                        <a href="https://en.wikipedia.org/wiki/Paris" class="table-link" target="_blank">Explore</a>
+                    </td>
+                    <td>
+                        <ul class="custom-list">
+                            <li>Eiffel Tower & Louvre Museum</li>
+                            <li>Seine River Cruises</li>
+                        </ul>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="id-cell">02</td>
+                    <td class="name-cell">Istanbul (Turkey)</td>
+                    <td>
+                        <a href="https://en.wikipedia.org/wiki/Istanbul" class="table-link" target="_blank">Explore</a>
+                    </td>
+                    <td>
+                        <ol class="custom-list-numbered">
+                            <li>Hagia Sophia & Blue Mosque</li>
+                            <li>Grand Bazaar Shopping</li>
+                        </ol>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+</body>
+</html>
